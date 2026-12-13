@@ -1,0 +1,580 @@
+Order ID,Customer ID,Product Name,Category,Quantity,Unit Price,Total Amount,Order Date,Payment Mode,Delivery Status,City or Region,Order ID Missing,Customer ID Missing,Product Name Missing,Category Missing,Order Date Missing,Order Date Invalid,Quantity Invalid,Unit Price Recovered,Calculated Total,Amount Difference,Total Amount Mismatch,Amount Review Required
+ORD100023,CUST1015,Power Bank,Electronics,1.0,1299.0,1299.0,2024-02-21,Credit Card,Cancelled,Lucknow,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100033,CUST1028,Shampoo,Beauty,3.0,349.0,1047.0,2025-01-26,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,1047.0,0.0,False,False
+ORD100121,CUST1081,Storage Organizer,Home & Kitchen,1.0,649.0,489.89,2024-03-06,UPI,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,649.0,-159.11,True,True
+ORD100416,CUST1035,Cricket Kit,Sports,3.0,3499.0,10497.0,2025-06-07,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,10497.0,0.0,False,False
+ORD100326,CUST1068,Cricket Kit,Sports,2.0,3499.0,6998.0,2025-06-19,Credit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100185,CUST1001,Yoga Mat,Sports,1.0,799.0,1037.25,2024-11-08,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,799.0,238.25,True,True
+ORD100364,CUST1132,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2024-05-25,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100258,CUST1131,Bedsheet Set,Home & Kitchen,2.0,1199.0,2398.0,2024-03-01,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+,CUST1052,Cookware Set,Home & Kitchen,1.0,2799.0,2799.0,2024-12-02,Net Banking,Delivered,Chennai,True,False,False,False,False,False,False,False,2799.0,0.0,False,False
+ORD100089,CUST1028,Desk Lamp,Home & Kitchen,3.0,899.0,2697.0,2024-08-30,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,2697.0,0.0,False,False
+ORD100341,CUST1101,Face Wash,Beauty,1.0,249.0,249.0,2024-08-08,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,249.0,0.0,False,False
+ORD100166,CUST1095,Power Bank,Electronics,4.0,1299.0,5196.0,2024-05-12,Net Banking,Delivered,Mumbai,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100030,CUST1071,Storage Organizer,Home & Kitchen,2.0,649.0,1298.0,2024-02-15,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,1298.0,0.0,False,False
+ORD100144,CUST1011,Wireless Mouse,Electronics,4.0,699.0,2796.0,2024-12-27,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,2796.0,0.0,False,False
+ORD100318,CUST1112,Power Bank,Electronics,2.0,1299.0,2598.0,2025-10-10,Credit Card,Returned,Jaipur,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100134,CUST1096,Sunscreen,Beauty,4.0,399.0,1596.0,2024-08-17,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100142,CUST1112,Keyboard,Electronics,2.0,1199.0,2398.0,2025-02-13,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100129,CUST1159,Dumbbell Set,Sports,4.0,1533.9,6135.6,2024-05-14,Credit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,6135.6,0.0,False,False
+ORD100342,CUST1116,Yoga Mat,Sports,4.0,799.0,3196.0,2025-04-13,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,3196.0,0.0,False,False
+ORD100333,CUST1135,Backpack,Fashion,3.0,1399.0,4197.0,,UPI,Returned,Lucknow,False,False,False,False,True,False,False,False,4197.0,0.0,False,False
+ORD100061,CUST1031,Storage Organizer,Home & Kitchen,3.0,649.0,1947.0,,UPI,Delivered,Chennai,False,False,False,False,True,False,False,False,1947.0,0.0,False,False
+ORD100135,CUST1002,Cycling Helmet,Sports,4.0,1299.0,5196.0,2024-03-22,UPI,Processing,Pune,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100369,CUST1020,Skipping Rope,Sports,4.0,299.0,1196.0,2024-03-18,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,1196.0,0.0,False,False
+ORD100263,CUST1097,Bluetooth Speaker,Electronics,3.0,1899.0,5697.0,2024-10-11,UPI,Returned,Mumbai,False,False,False,False,False,False,False,False,5697.0,0.0,False,False
+ORD100229,CUST1118,Hair Serum,Beauty,2.0,599.0,1198.0,2024-04-26,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1198.0,0.0,False,False
+ORD100356,CUST1139,Cricket Kit,Sports,4.0,3917.08,15668.32,2024-10-16,Cash on Delivery,Processing,Pune,False,False,False,False,False,False,False,False,15668.32,0.0,False,False
+ORD100313,CUST1121,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2024-11-05,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100253,CUST1080,Bedsheet Set,Home & Kitchen,1.0,1199.0,1199.0,2024-03-21,Net Banking,Returned,Kolkata,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100265,CUST1081,Running Shoes,Fashion,1.0,2499.0,2499.0,2025-06-02,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,2499.0,0.0,False,False
+ORD100078,CUST1040,Sunscreen,Beauty,4.0,399.0,1596.0,2025-05-25,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100124,CUST1088,Hair Serum,Beauty,2.0,599.0,1198.0,2024-03-27,Debit Card,Unknown,Kolkata,False,False,False,False,False,False,False,False,1198.0,0.0,False,False
+ORD100260,CUST1133,Cookware Set,Home & Kitchen,1.0,2799.0,2799.0,2024-02-17,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,2799.0,0.0,False,False
+ORD100169,CUST1081,Storage Organizer,Home & Kitchen,4.0,649.0,2596.0,2024-06-26,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,2596.0,0.0,False,False
+ORD100304,CUST1093,Wireless Mouse,Electronics,2.0,699.0,1398.0,2024-07-22,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1398.0,0.0,False,False
+ORD100018,CUST1111,Wireless Mouse,Electronics,4.0,699.0,2796.0,2024-12-28,Credit Card,Processing,Jaipur,False,False,False,False,False,False,False,False,2796.0,0.0,False,False
+ORD100281,CUST1096,Backpack,Fashion,4.0,1399.0,5596.0,2025-09-11,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,5596.0,0.0,False,False
+ORD100160,CUST1041,Cricket Kit,Sports,4.0,3499.0,13996.0,2024-01-12,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,13996.0,0.0,False,False
+ORD100352,CUST1153,Skipping Rope,Sports,1.0,299.0,299.0,2024-02-22,Cash on Delivery,Delivered,Lucknow,False,False,False,False,False,False,False,False,299.0,0.0,False,False
+ORD100245,CUST1114,Desk Lamp,Home & Kitchen,4.0,899.0,3596.0,2024-10-01,Unknown,Processing,Pune,False,False,False,False,False,False,False,False,3596.0,0.0,False,False
+ORD100203,CUST1005,Storage Organizer,Home & Kitchen,3.0,709.97,2129.91,2024-07-01,Credit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,2129.91,0.0,False,False
+ORD100330,CUST1024,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2025-01-16,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100349,,Cricket Kit,Sports,2.0,3499.0,6998.0,2025-11-11,Net Banking,Delivered,Pune,False,True,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100173,CUST1121,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-12-04,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100331,CUST1152,Storage Organizer,Home & Kitchen,1.0,649.0,649.0,2025-09-05,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,649.0,0.0,False,False
+ORD100369,CUST1020,Cricket Kit,Sports,2.0,3499.0,6998.0,2024-03-18,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100044,CUST1071,Desk Lamp,Home & Kitchen,3.0,899.0,2697.0,,Debit Card,Delivered,Ahmedabad,False,False,False,False,True,False,False,False,2697.0,0.0,False,False
+ORD100185,CUST1001,Face Wash,Beauty,3.0,249.0,747.0,2024-11-08,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,747.0,0.0,False,False
+ORD100264,CUST1060,Face Wash,Beauty,1.0,249.0,249.0,2025-06-16,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,249.0,0.0,False,False
+ORD100014,CUST1062,Dumbbell Set,Sports,2.0,1599.0,3198.0,2025-03-08,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,3198.0,0.0,False,False
+ORD100322,CUST1044,Storage Organizer,Home & Kitchen,-1.0,649.0,649.0,2024-06-05,Debit Card,Shipped,Chennai,False,False,False,False,False,False,True,False,-649.0,1298.0,True,False
+ORD100096,CUST1061,Cricket Kit,Sports,2.0,3499.0,6998.0,2025-07-04,Credit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100142,CUST1112,Skipping Rope,Sports,1.0,299.0,299.0,2025-02-13,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,299.0,0.0,False,False
+ORD100343,CUST1124,Moisturizer,Beauty,2.0,499.0,998.0,2025-04-06,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100017,CUST1072,Cycling Helmet,Sports,4.0,1299.0,5196.0,2025-11-16,UPI,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100243,CUST1052,Cookware Set,Home & Kitchen,1.0,2799.0,2799.0,2024-05-15,UPI,Cancelled,Delhi,False,False,False,False,False,False,False,False,2799.0,0.0,False,False
+ORD100097,,Water Bottle,Home & Kitchen,3.0,399.0,1197.0,2024-03-02,UPI,Delivered,Chennai,False,True,False,False,False,False,False,False,1197.0,0.0,False,False
+ORD100133,CUST1057,Desk Lamp,Home & Kitchen,4.0,899.0,3596.0,2025-06-04,Net Banking,Delivered,Chennai,False,False,False,False,False,False,False,False,3596.0,0.0,False,False
+ORD100130,CUST1115,Denim Jeans,Fashion,4.0,1799.0,7196.0,2024-08-27,UPI,Returned,Kolkata,False,False,False,False,False,False,False,False,7196.0,0.0,False,False
+ORD100086,CUST1145,Dumbbell Set,Sports,4.0,1599.0,6396.0,2025-11-29,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,6396.0,0.0,False,False
+ORD100098,CUST1092,Yoga Mat,Sports,1.0,799.0,799.0,2024-03-03,UPI,Returned,Jaipur,False,False,False,False,False,False,False,False,799.0,0.0,False,False
+ORD100288,CUST1020,Sunscreen,Beauty,1.0,399.0,399.0,2025-07-14,UPI,Returned,Mumbai,False,False,False,False,False,False,False,False,399.0,0.0,False,False
+ORD100223,CUST1012,Cycling Helmet,Sports,2.0,1299.0,2598.0,2025-07-30,Net Banking,Delivered,Jaipur,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100418,CUST1137,Shampoo,Beauty,2.0,349.0,698.0,2024-09-01,Net Banking,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,698.0,0.0,False,False
+ORD100235,CUST1029,Keyboard,Electronics,3.0,1199.0,3597.0,2025-09-08,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100061,CUST1031,Running Shoes,Fashion,2.0,2499.0,4998.0,2024-07-16,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,4998.0,0.0,False,False
+ORD100327,CUST1124,Yoga Mat,Sports,1.0,799.0,799.0,2024-04-12,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,799.0,0.0,False,False
+ORD100236,CUST1023,Skipping Rope,Sports,4.0,299.0,1196.0,2025-03-25,Cash on Delivery,Delivered,Mumbai,False,False,False,False,False,False,False,False,1196.0,0.0,False,False
+ORD100228,CUST1110,Dumbbell Set,Sports,3.0,1599.0,4797.0,2025-02-02,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,4797.0,0.0,False,False
+ORD100219,CUST1075,Bedsheet Set,Home & Kitchen,3.0,1199.0,3597.0,2025-10-10,Net Banking,Shipped,Ahmedabad,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100233,CUST1099,Moisturizer,Beauty,2.0,499.0,998.0,2025-07-29,Debit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100153,CUST1034,Denim Jeans,Fashion,2.0,1799.0,3598.0,2025-03-19,Cash on Delivery,Delivered,Kolkata,False,False,False,False,False,False,False,False,3598.0,0.0,False,False
+ORD100152,CUST1082,Cycling Helmet,Sports,2.0,1299.0,2598.0,2025-10-19,Credit Card,Shipped,Mumbai,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100378,CUST1106,Yoga Mat,Sports,2.0,741.05,1482.1,2024-01-23,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1482.1,0.0,False,False
+ORD100190,CUST1012,Skipping Rope,Sports,3.0,299.0,897.0,2025-02-15,UPI,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,897.0,0.0,False,False
+ORD100226,CUST1028,Dumbbell Set,Sports,3.0,1599.0,4797.0,2025-11-24,Net Banking,Shipped,Bengaluru,False,False,False,False,False,False,False,False,4797.0,0.0,False,False
+ORD100289,CUST1053,Keyboard,Electronics,4.0,1199.0,4796.0,2024-07-13,Debit Card,Shipped,Jaipur,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100296,CUST1050,Wrist Watch,Fashion,3.0,2199.0,6597.0,2024-09-05,Credit Card,Returned,Pune,False,False,False,False,False,False,False,False,6597.0,0.0,False,False
+ORD100385,CUST1002,Denim Jeans,Fashion,4.0,1799.0,7196.0,2024-08-01,Credit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,7196.0,0.0,False,False
+ORD100051,CUST1021,Running Shoes,Fashion,4.0,2499.0,9996.0,2025-04-26,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,9996.0,0.0,False,False
+ORD100007,CUST1044,Shampoo,Beauty,1.0,349.0,349.0,2025-06-30,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,349.0,0.0,False,False
+ORD100220,CUST1145,Keyboard,Electronics,2.0,1199.0,2398.0,2024-07-23,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100172,CUST1070,Dumbbell Set,Sports,2.0,1557.41,3114.82,2024-05-20,Debit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,3114.82,0.0,False,False
+ORD100037,CUST1018,Storage Organizer,Home & Kitchen,3.0,649.0,1947.0,2025-11-11,Debit Card,Delivered,Unknown,False,False,False,False,False,False,False,False,1947.0,0.0,False,False
+ORD100175,CUST1048,Cookware Set,Home & Kitchen,4.0,2799.0,11196.0,2024-10-23,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,11196.0,0.0,False,False
+ORD100137,CUST1128,Denim Jeans,Fashion,4.0,1719.56,6878.24,2025-03-09,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,6878.24,0.0,False,False
+ORD100062,CUST1050,Skipping Rope,Sports,2.0,299.0,598.0,2024-10-30,Credit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,598.0,0.0,False,False
+ORD100240,CUST1024,Moisturizer,Beauty,3.0,499.0,1497.0,2025-02-16,Debit Card,Shipped,Kolkata,False,False,False,False,False,False,False,False,1497.0,0.0,False,False
+ORD100208,CUST1146,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2025-01-05,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100194,CUST1066,Cycling Helmet,Sports,1.0,1299.0,1299.0,2024-07-27,Debit Card,Cancelled,Chennai,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100083,CUST1068,Cricket Kit,Sports,3.0,3499.0,10497.0,2024-12-12,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,10497.0,0.0,False,False
+ORD100275,CUST1082,Hair Serum,Beauty,3.0,599.0,1797.0,2025-09-03,UPI,Processing,Hyderabad,False,False,False,False,False,False,False,False,1797.0,0.0,False,False
+ORD100291,CUST1075,Shampoo,Beauty,1.0,349.0,349.0,2024-03-24,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,349.0,0.0,False,False
+ORD100055,CUST1126,Backpack,Fashion,2.0,1399.0,2798.0,2024-04-18,Net Banking,Delivered,Jaipur,False,False,False,False,False,False,False,False,2798.0,0.0,False,False
+ORD100170,CUST1064,Cycling Helmet,Sports,4.0,1299.0,5196.0,2024-12-10,UPI,Cancelled,Kolkata,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100003,CUST1072,Water Bottle,Home & Kitchen,1.0,399.0,399.0,2024-07-01,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,399.0,0.0,False,False
+ORD100393,CUST1093,Shampoo,Beauty,4.0,349.0,1396.0,2024-01-09,Net Banking,Delivered,Pune,False,False,False,False,False,False,False,False,1396.0,0.0,False,False
+ORD100148,CUST1019,Cookware Set,Home & Kitchen,1.0,2799.0,2799.0,2025-07-04,Cash on Delivery,Delivered,Bengaluru,False,False,False,False,False,False,False,False,2799.0,0.0,False,False
+ORD100280,CUST1083,Power Bank,Electronics,3.0,1299.0,3897.0,2024-01-03,UPI,Shipped,Pune,False,False,False,False,False,False,False,False,3897.0,0.0,False,False
+ORD100056,CUST1152,Sunscreen,Beauty,4.0,399.0,1596.0,2024-01-10,Cash on Delivery,Processing,Chennai,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100052,CUST1145,Yoga Mat,Sports,2.0,799.0,1598.0,2024-11-08,Debit Card,Shipped,Ahmedabad,False,False,False,False,False,False,False,False,1598.0,0.0,False,False
+ORD100365,CUST1141,Wrist Watch,Fashion,4.0,2199.0,8796.0,2025-04-17,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,8796.0,0.0,False,False
+ORD100002,CUST1060,Cricket Kit,Sports,2.0,3499.0,6998.0,2025-01-06,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100389,CUST1042,Wireless Mouse,Electronics,2.0,699.0,1398.0,2024-12-04,Credit Card,Shipped,Hyderabad,False,False,False,False,False,False,False,False,1398.0,0.0,False,False
+ORD100382,CUST1130,Wrist Watch,Fashion,1.0,2199.0,2199.0,2025-05-03,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,2199.0,0.0,False,False
+ORD100168,CUST1108,Face Wash,Beauty,2.0,249.0,498.0,2024-04-06,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100146,CUST1020,Cotton T-Shirt,Fashion,1.0,499.0,499.0,2025-10-08,Credit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100397,CUST1097,Moisturizer,Beauty,1.0,499.0,499.0,2025-07-30,Debit Card,Shipped,Ahmedabad,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100189,CUST1029,Running Shoes,Fashion,1.0,2499.0,2499.0,2024-02-02,Debit Card,Cancelled,Jaipur,False,False,False,False,False,False,False,False,2499.0,0.0,False,False
+ORD100386,CUST1040,Storage Organizer,Home & Kitchen,3.0,649.0,1947.0,2025-12-03,UPI,Processing,Lucknow,False,False,False,False,False,False,False,False,1947.0,0.0,False,False
+ORD100404,CUST1068,Moisturizer,Beauty,2.0,499.0,998.0,2024-08-30,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100329,CUST1012,Hair Serum,Beauty,3.0,599.0,1797.0,2024-10-01,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1797.0,0.0,False,False
+ORD100405,CUST1096,Dumbbell Set,Sports,1.0,1599.0,1599.0,2025-08-01,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,1599.0,0.0,False,False
+ORD100357,CUST1050,Wrist Watch,Fashion,4.0,2199.0,8796.0,2024-11-24,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,8796.0,0.0,False,False
+ORD100058,CUST1153,Moisturizer,Beauty,2.0,499.0,998.0,2024-09-10,UPI,Cancelled,Kolkata,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100333,CUST1135,Cycling Helmet,Sports,1.0,1299.0,1299.0,2025-08-13,UPI,Returned,Lucknow,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100324,CUST1065,Face Wash,Beauty,3.0,249.0,747.0,,UPI,Shipped,Bengaluru,False,False,False,False,False,True,False,False,747.0,0.0,False,False
+ORD100041,CUST1038,Keyboard,Electronics,4.0,1199.0,4796.0,2024-01-26,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100167,CUST1150,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2025-06-05,Credit Card,Shipped,Bengaluru,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100012,CUST1117,USB-C Hub,Electronics,2.0,1499.0,2998.0,2024-04-01,Net Banking,Shipped,Delhi,False,False,False,False,False,False,False,False,2998.0,0.0,False,False
+ORD100201,CUST1139,Wireless Mouse,Electronics,4.0,699.0,2796.0,2025-10-19,Credit Card,Processing,Pune,False,False,False,False,False,False,False,False,2796.0,0.0,False,False
+ORD100347,CUST1015,Desk Lamp,Home & Kitchen,1.0,899.0,899.0,2024-07-23,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,899.0,0.0,False,False
+ORD100377,CUST1031,Moisturizer,Beauty,2.0,499.0,998.0,2025-07-11,Credit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100255,CUST1045,Storage Organizer,Home & Kitchen,3.0,649.0,1947.0,2024-02-05,Debit Card,Shipped,Pune,False,False,False,False,False,False,False,False,1947.0,0.0,False,False
+ORD100118,CUST1135,Cotton T-Shirt,Fashion,1.0,499.0,499.0,2024-03-21,Cash on Delivery,Shipped,Jaipur,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100041,CUST1038,Dumbbell Set,Sports,4.0,1599.0,6396.0,2024-01-26,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,6396.0,0.0,False,False
+ORD100040,CUST1055,Denim Jeans,Fashion,2.0,1799.0,3598.0,2025-07-06,Cash on Delivery,Returned,Ahmedabad,False,False,False,False,False,False,False,False,3598.0,0.0,False,False
+ORD100144,CUST1011,Cotton T-Shirt,Fashion,2.0,499.0,998.0,2024-12-27,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100043,CUST1032,Moisturizer,Beauty,3.0,499.0,1497.0,2025-12-04,Cash on Delivery,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1497.0,0.0,False,False
+ORD100158,CUST1124,Storage Organizer,Home & Kitchen,1.0,649.0,649.0,2025-04-20,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,649.0,0.0,False,False
+ORD100267,CUST1031,Desk Lamp,Home & Kitchen,1.0,899.0,899.0,2024-02-04,Cash on Delivery,Delivered,Bengaluru,False,False,False,False,False,False,False,False,899.0,0.0,False,False
+ORD100113,CUST1056,Cricket Kit,Sports,3.0,3389.06,10167.18,2025-08-06,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,10167.18,0.0,False,False
+ORD100117,CUST1044,Bluetooth Speaker,Electronics,4.0,1899.0,7596.0,2025-09-24,Cash on Delivery,Cancelled,Ahmedabad,False,False,False,False,False,False,False,False,7596.0,0.0,False,False
+ORD100030,CUST1071,Backpack,Fashion,4.0,1399.0,5596.0,2024-02-15,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,5596.0,0.0,False,False
+ORD100024,CUST1018,Dumbbell Set,Sports,1.0,1599.0,1599.0,2025-01-09,Debit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,1599.0,0.0,False,False
+ORD100103,CUST1103,USB-C Hub,Electronics,2.0,1397.82,2795.64,2025-12-03,Credit Card,Cancelled,Mumbai,False,False,False,False,False,False,False,False,2795.64,0.0,False,False
+ORD100006,CUST1098,Denim Jeans,Fashion,1.0,1799.0,1799.0,2024-11-10,Debit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,1799.0,0.0,False,False
+ORD100127,CUST1097,USB-C Hub,Electronics,3.0,1499.0,4497.0,2025-10-20,Cash on Delivery,Delivered,Chennai,False,False,False,False,False,False,False,False,4497.0,0.0,False,False
+ORD100106,CUST1103,Backpack,Fashion,1.0,1399.0,1399.0,2025-01-03,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,1399.0,0.0,False,False
+ORD100187,CUST1139,Running Shoes,Fashion,1.0,2499.0,2499.0,2024-05-16,UPI,Returned,Chennai,False,False,False,False,False,False,False,False,2499.0,0.0,False,False
+ORD100222,CUST1108,Cycling Helmet,Sports,1.0,1299.0,1299.0,2025-10-07,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100076,,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2025-02-10,Debit Card,Delivered,Ahmedabad,False,True,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100089,CUST1028,Water Bottle,Home & Kitchen,4.0,399.0,1596.0,2024-08-30,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100031,CUST1011,Storage Organizer,Home & Kitchen,4.0,649.0,2596.0,2024-11-11,Cash on Delivery,Shipped,Chennai,False,False,False,False,False,False,False,False,2596.0,0.0,False,False
+ORD100174,CUST1023,Cotton T-Shirt,Fashion,4.0,499.0,1996.0,2025-10-29,UPI,Unknown,Lucknow,False,False,False,False,False,False,False,False,1996.0,0.0,False,False
+ORD100168,CUST1108,Skipping Rope,Sports,4.0,299.0,1196.0,2024-04-06,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,1196.0,0.0,False,False
+ORD100077,CUST1156,Cotton T-Shirt,Fashion,4.0,499.0,1996.0,2024-02-09,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1996.0,0.0,False,False
+ORD100109,CUST1090,Hair Serum,Beauty,1.0,599.0,599.0,2025-07-23,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,599.0,0.0,False,False
+ORD100183,CUST1130,Face Wash,Beauty,4.0,249.0,996.0,2024-07-26,Credit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,996.0,0.0,False,False
+ORD100081,CUST1106,Wrist Watch,Fashion,3.0,2199.0,6597.0,2024-02-14,Debit Card,Shipped,Chennai,False,False,False,False,False,False,False,False,6597.0,0.0,False,False
+ORD100084,CUST1061,Wireless Mouse,Electronics,4.0,699.0,2796.0,2025-08-10,Net Banking,Shipped,Delhi,False,False,False,False,False,False,False,False,2796.0,0.0,False,False
+ORD100242,CUST1034,Wireless Mouse,Electronics,4.0,789.05,3156.2,2025-02-08,Cash on Delivery,Cancelled,Ahmedabad,False,False,False,False,False,False,False,False,3156.2,0.0,False,False
+ORD100216,CUST1017,Cookware Set,Home & Kitchen,2.0,2799.0,5598.0,2024-06-20,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,5598.0,0.0,False,False
+ORD100264,CUST1060,Power Bank,Electronics,1.0,1299.0,1299.0,2025-06-16,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100300,CUST1085,Face Wash,Beauty,2.0,249.0,498.0,2024-08-31,Debit Card,Cancelled,Pune,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100366,CUST1092,Storage Organizer,Home & Kitchen,2.0,649.0,1298.0,2024-11-05,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1298.0,0.0,False,False
+ORD100254,CUST1112,Cycling Helmet,Sports,1.0,1299.0,1299.0,2024-01-09,UPI,Cancelled,Pune,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100071,CUST1083,Cycling Helmet,Sports,1.0,1299.0,1634.8,2025-10-09,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,1299.0,335.8,True,True
+ORD100111,CUST1008,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-03-04,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100239,CUST1034,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2024-12-09,Debit Card,Processing,Bengaluru,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100013,CUST1042,USB-C Hub,Electronics,-3.0,1499.0,4497.0,2025-06-07,Cash on Delivery,Delivered,Kolkata,False,False,False,False,False,False,True,False,-4497.0,8994.0,True,False
+ORD100400,CUST1062,Desk Lamp,Home & Kitchen,1.0,899.0,899.0,2024-09-28,UPI,Processing,Hyderabad,False,False,False,False,False,False,False,False,899.0,0.0,False,False
+ORD100303,CUST1135,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2025-05-08,UPI,Processing,Pune,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100244,CUST1043,Face Wash,Beauty,1.0,247.27,247.27,2024-02-23,Debit Card,Shipped,Jaipur,False,False,False,False,False,False,False,False,247.27,0.0,False,False
+ORD100150,CUST1052,Bedsheet Set,Home & Kitchen,2.0,1199.0,2398.0,2024-05-22,Cash on Delivery,Delivered,Hyderabad,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100399,CUST1122,Backpack,Fashion,2.0,1399.0,2798.0,,UPI,Delivered,Chennai,False,False,False,False,True,False,False,False,2798.0,0.0,False,False
+ORD100355,CUST1115,Bedsheet Set,Home & Kitchen,1.0,1199.0,1199.0,2024-03-09,Cash on Delivery,Delivered,Lucknow,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100268,CUST1092,Cycling Helmet,Sports,2.0,1299.0,2598.0,2025-09-02,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100412,,Storage Organizer,Home & Kitchen,4.0,649.0,2596.0,2025-11-09,UPI,Delivered,Jaipur,False,True,False,False,False,False,False,False,2596.0,0.0,False,False
+ORD100416,CUST1035,Hair Serum,Beauty,2.0,599.0,1198.0,2025-06-07,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1198.0,0.0,False,False
+ORD100067,CUST1068,Keyboard,Electronics,4.0,1199.0,4796.0,2025-07-11,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100267,CUST1031,Yoga Mat,Sports,2.0,799.0,1598.0,2024-02-04,Cash on Delivery,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1598.0,0.0,False,False
+ORD100229,CUST1118,Storage Organizer,Home & Kitchen,4.0,649.0,2596.0,2024-04-26,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,2596.0,0.0,False,False
+ORD100007,CUST1044,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2025-06-30,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100139,CUST1089,USB-C Hub,Electronics,3.0,1499.0,4497.0,2024-03-09,Cash on Delivery,Shipped,Mumbai,False,False,False,False,False,False,False,False,4497.0,0.0,False,False
+ORD100397,CUST1097,Water Bottle,Home & Kitchen,4.0,399.0,1596.0,2025-07-30,Unknown,Shipped,Ahmedabad,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100147,CUST1128,Sunscreen,Beauty,1.0,399.0,399.0,2025-06-14,Cash on Delivery,Delivered,Jaipur,False,False,False,False,False,False,False,False,399.0,0.0,False,False
+ORD100289,CUST1053,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-07-13,Debit Card,Shipped,Jaipur,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100202,CUST1060,Cycling Helmet,Sports,4.0,1299.0,5196.0,2024-10-03,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100224,CUST1101,Bedsheet Set,Home & Kitchen,2.0,1199.0,2398.0,2025-04-19,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100122,CUST1019,Wireless Mouse,Electronics,4.0,699.0,2796.0,2024-11-13,Credit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,2796.0,0.0,False,False
+ORD100107,CUST1022,Yoga Mat,Sports,3.0,799.0,2397.0,2024-05-04,UPI,Shipped,Jaipur,False,False,False,False,False,False,False,False,2397.0,0.0,False,False
+ORD100149,CUST1075,Storage Organizer,Home & Kitchen,2.0,649.0,1298.0,2024-03-11,Debit Card,Cancelled,Bengaluru,False,False,False,False,False,False,False,False,1298.0,0.0,False,False
+ORD100181,CUST1117,Dumbbell Set,Sports,2.0,1599.0,3198.0,2025-12-09,Credit Card,Delivered,Chennai,False,False,False,False,False,False,False,False,3198.0,0.0,False,False
+ORD100320,CUST1027,Cookware Set,Home & Kitchen,4.0,2799.0,11196.0,2025-01-27,Debit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,11196.0,0.0,False,False
+ORD100199,CUST1051,Cookware Set,Home & Kitchen,4.0,2799.0,11196.0,2024-03-12,Credit Card,Unknown,Hyderabad,False,False,False,False,False,False,False,False,11196.0,0.0,False,False
+ORD100256,CUST1033,Storage Organizer,Home & Kitchen,1.0,649.0,649.0,2024-02-10,Cash on Delivery,Delivered,Mumbai,False,False,False,False,False,False,False,False,649.0,0.0,False,False
+ORD100415,CUST1044,Moisturizer,Beauty,3.0,499.0,1497.0,2024-01-30,Debit Card,Processing,Pune,False,False,False,False,False,False,False,False,1497.0,0.0,False,False
+ORD100302,CUST1133,Cricket Kit,Sports,2.0,3499.0,6998.0,2025-01-17,Credit Card,Delivered,Pune,False,False,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100310,CUST1071,Power Bank,Electronics,4.0,1299.0,5196.0,2024-09-24,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100247,CUST1039,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2025-02-25,Debit Card,Processing,Lucknow,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100380,CUST1121,Dumbbell Set,Sports,3.0,1599.0,4797.0,2025-08-05,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,4797.0,0.0,False,False
+ORD100098,CUST1092,Yoga Mat,Sports,1.0,799.0,799.0,,UPI,Returned,Jaipur,False,False,False,False,False,True,False,False,799.0,0.0,False,False
+ORD100401,CUST1139,Skipping Rope,Sports,4.0,299.0,1196.0,2024-02-13,Credit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,1196.0,0.0,False,False
+ORD100374,CUST1068,Yoga Mat,Sports,3.0,799.0,2397.0,2025-08-15,Debit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,2397.0,0.0,False,False
+ORD100316,CUST1118,Desk Lamp,Home & Kitchen,3.0,899.0,2697.0,,Cash on Delivery,Delivered,Chennai,False,False,False,False,True,False,False,False,2697.0,0.0,False,False
+ORD100245,CUST1114,Wireless Mouse,Electronics,3.0,699.0,2097.0,2024-10-01,Debit Card,Processing,Pune,False,False,False,False,False,False,False,False,2097.0,0.0,False,False
+ORD100327,CUST1124,Cricket Kit,Sports,2.0,3499.0,6998.0,2024-04-12,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100007,CUST1044,Dumbbell Set,Sports,3.0,1599.0,4797.0,2025-06-30,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,4797.0,0.0,False,False
+ORD100367,CUST1094,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2024-11-19,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100276,CUST1060,Bluetooth Speaker,Electronics,4.0,1899.0,7596.0,2024-12-06,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,7596.0,0.0,False,False
+ORD100093,CUST1102,Keyboard,Electronics,3.0,1199.0,3597.0,2025-07-24,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100239,CUST1034,Moisturizer,Beauty,2.0,499.0,998.0,2024-12-09,Debit Card,Processing,Bengaluru,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100317,CUST1002,Backpack,Fashion,1.0,1399.0,1399.0,2025-07-04,UPI,Shipped,Delhi,False,False,False,False,False,False,False,False,1399.0,0.0,False,False
+ORD100314,CUST1150,Wrist Watch,Fashion,1.0,2199.0,2199.0,2024-10-28,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,2199.0,0.0,False,False
+ORD100105,CUST1030,Backpack,Fashion,3.0,1399.0,4197.0,2025-01-11,Debit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100100,CUST1038,Wrist Watch,Fashion,3.0,2044.21,6132.63,2025-02-09,UPI,Returned,Pune,False,False,False,False,False,False,False,False,6132.63,0.0,False,False
+ORD100009,CUST1110,Face Wash,Beauty,1.0,249.0,249.0,2025-08-20,Credit Card,Returned,Jaipur,False,False,False,False,False,False,False,False,249.0,0.0,False,False
+ORD100163,CUST1141,Shampoo,Beauty,3.0,349.0,1047.0,2024-10-13,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,1047.0,0.0,False,False
+ORD100321,CUST1035,Face Wash,Beauty,2.0,249.0,498.0,2024-12-16,Credit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100361,CUST1078,Keyboard,Electronics,2.0,1199.0,2398.0,2025-09-13,UPI,Cancelled,Mumbai,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100194,CUST1066,Power Bank,Electronics,2.0,1251.13,2502.26,2024-07-27,Debit Card,Cancelled,Chennai,False,False,False,False,False,False,False,False,2502.26,0.0,False,False
+ORD100313,CUST1121,Bedsheet Set,Home & Kitchen,3.0,1199.0,3597.0,2024-11-05,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100115,CUST1137,,Beauty,4.0,280.46,1121.84,2024-08-23,Unknown,Delivered,Kolkata,False,False,True,False,False,False,False,False,1121.84,0.0,False,False
+ORD100220,CUST1145,Water Bottle,Home & Kitchen,4.0,399.0,1596.0,2024-07-23,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100074,CUST1127,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-10-22,Cash on Delivery,Delivered,Jaipur,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100098,CUST1092,Face Wash,Beauty,2.0,249.0,498.0,2024-03-03,UPI,Returned,Jaipur,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100116,CUST1081,Keyboard,Electronics,1.0,1199.0,1199.0,2025-12-08,Debit Card,Shipped,Jaipur,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100032,CUST1040,Bluetooth Speaker,Electronics,3.0,1899.0,5697.0,2024-08-30,Net Banking,Processing,Bengaluru,False,False,False,False,False,False,False,False,5697.0,0.0,False,False
+ORD100284,CUST1027,Desk Lamp,Home & Kitchen,1.0,899.0,899.0,2025-05-23,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,899.0,0.0,False,False
+ORD100031,CUST1011,Desk Lamp,Home & Kitchen,2.0,899.0,1798.0,2024-11-11,Cash on Delivery,Shipped,Chennai,False,False,False,False,False,False,False,False,1798.0,0.0,False,False
+ORD100015,CUST1141,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2024-06-18,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100307,CUST1069,Keyboard,Electronics,2.0,1199.0,2398.0,2025-10-29,Credit Card,Processing,Jaipur,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100143,CUST1083,Sunscreen,Beauty,4.0,399.0,1596.0,2024-04-15,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100292,CUST1100,Bedsheet Set,Home & Kitchen,0.0,1199.0,4796.0,2024-08-07,Cash on Delivery,Delivered,Chennai,False,False,False,False,False,False,True,False,0.0,4796.0,True,False
+ORD100398,CUST1091,Keyboard,Electronics,3.0,1354.17,4062.51,2025-12-06,UPI,Processing,Kolkata,False,False,False,False,False,False,False,False,4062.51,0.0,False,False
+ORD100010,CUST1040,Hair Serum,Beauty,4.0,599.0,2396.0,2025-04-10,Cash on Delivery,Delivered,Bengaluru,False,False,False,False,False,False,False,False,2396.0,0.0,False,False
+ORD100180,CUST1129,Running Shoes,Fashion,2.0,2499.0,4998.0,2024-11-14,Debit Card,Cancelled,Mumbai,False,False,False,False,False,False,False,False,4998.0,0.0,False,False
+ORD100075,CUST1104,Wrist Watch,Fashion,3.0,2199.0,6597.0,2025-10-06,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,6597.0,0.0,False,False
+ORD100138,CUST1147,Water Bottle,Home & Kitchen,3.0,399.0,1197.0,2025-02-03,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1197.0,0.0,False,False
+ORD100179,CUST1002,Storage Organizer,Home & Kitchen,0.0,649.0,649.0,2024-09-24,UPI,Shipped,Jaipur,False,False,False,False,False,False,True,False,0.0,649.0,True,False
+ORD100252,CUST1004,Face Wash,Beauty,2.0,249.0,498.0,2024-09-25,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100025,CUST1108,Desk Lamp,Home & Kitchen,3.0,899.0,2697.0,2025-04-11,Credit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,2697.0,0.0,False,False
+ORD100147,CUST1128,Sunscreen,Beauty,3.0,399.0,1197.0,2025-06-14,Cash on Delivery,Delivered,Jaipur,False,False,False,False,False,False,False,False,1197.0,0.0,False,False
+ORD100208,CUST1146,Cycling Helmet,Sports,1.0,1299.0,1299.0,2025-01-05,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100354,CUST1085,Yoga Mat,Sports,1.0,799.0,799.0,2025-04-01,UPI,Shipped,Delhi,False,False,False,False,False,False,False,False,799.0,0.0,False,False
+,CUST1045,Face Wash,Beauty,3.0,249.0,747.0,2025-04-20,Debit Card,Processing,Ahmedabad,True,False,False,False,False,False,False,False,747.0,0.0,False,False
+ORD100353,CUST1134,Desk Lamp,Home & Kitchen,2.0,899.0,1798.0,2024-10-03,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,1798.0,0.0,False,False
+ORD100384,CUST1148,USB-C Hub,Electronics,4.0,1499.0,5996.0,2024-10-04,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,5996.0,0.0,False,False
+ORD100252,CUST1004,Skipping Rope,Sports,4.0,299.0,1196.0,2024-09-25,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1196.0,0.0,False,False
+ORD100396,CUST1028,Skipping Rope,Sports,3.0,299.0,897.0,2025-07-26,Credit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,897.0,0.0,False,False
+ORD100214,CUST1024,Moisturizer,Beauty,1.0,499.0,499.0,2025-03-09,Cash on Delivery,Processing,Lucknow,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100085,CUST1077,Sunscreen,Beauty,2.0,399.0,798.0,2024-01-30,UPI,Delivered,Unknown,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100042,CUST1063,Sunscreen,Beauty,2.0,399.0,798.0,2024-05-31,Cash on Delivery,Processing,Pune,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100186,CUST1035,Moisturizer,Beauty,1.0,499.0,499.0,2025-10-18,Credit Card,Cancelled,Jaipur,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100235,CUST1029,Face Wash,Beauty,2.0,249.0,498.0,2025-09-08,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100357,CUST1050,Cycling Helmet,Sports,1.0,1299.0,1299.0,2024-11-24,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100004,CUST1092,Keyboard,Electronics,1.0,1199.0,1199.0,2024-12-18,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100179,CUST1002,Shampoo,Beauty,2.0,349.0,698.0,2024-09-24,UPI,Shipped,Jaipur,False,False,False,False,False,False,False,False,698.0,0.0,False,False
+ORD100195,CUST1049,Keyboard,Electronics,2.0,1199.0,2398.0,2025-08-24,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100420,CUST1021,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2025-03-08,Credit Card,Shipped,Hyderabad,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100406,CUST1061,Sunscreen,Beauty,3.0,399.0,1197.0,2025-07-22,Cash on Delivery,Delivered,Jaipur,False,False,False,False,False,False,False,False,1197.0,0.0,False,False
+ORD100229,CUST1118,Yoga Mat,Sports,3.0,799.0,2397.0,2024-04-26,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,2397.0,0.0,False,False
+ORD100300,CUST1085,USB-C Hub,Electronics,3.0,1499.0,4497.0,2024-08-31,Debit Card,Cancelled,Pune,False,False,False,False,False,False,False,False,4497.0,0.0,False,False
+ORD100315,CUST1098,Denim Jeans,Fashion,4.0,1799.0,7196.0,2025-06-26,Credit Card,Processing,Delhi,False,False,False,False,False,False,False,False,7196.0,0.0,False,False
+ORD100094,CUST1068,Backpack,Fashion,1.0,1399.0,1399.0,2025-08-21,Cash on Delivery,Cancelled,Jaipur,False,False,False,False,False,False,False,False,1399.0,0.0,False,False
+ORD100400,CUST1062,Keyboard,Electronics,1.0,1199.0,1199.0,2024-09-28,UPI,Processing,Hyderabad,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100336,CUST1061,Moisturizer,Beauty,3.0,499.0,1497.0,2024-03-21,Credit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,1497.0,0.0,False,False
+ORD100114,CUST1154,Moisturizer,Beauty,2.0,499.0,998.0,2024-02-26,UPI,Cancelled,Pune,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100264,CUST1060,Running Shoes,Fashion,3.0,2499.0,7497.0,2025-06-16,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,7497.0,0.0,False,False
+ORD100096,CUST1061,Keyboard,Electronics,4.0,1199.0,4796.0,2025-04-07,Credit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100306,CUST1024,Running Shoes,Fashion,2.0,2499.0,4998.0,2024-10-18,Credit Card,Delivered,Pune,False,False,False,False,False,False,False,False,4998.0,0.0,False,False
+ORD100350,CUST1050,Wrist Watch,Fashion,1.0,2199.0,2199.0,2024-10-28,UPI,Shipped,Ahmedabad,False,False,False,False,False,False,False,False,2199.0,0.0,False,False
+ORD100063,CUST1126,Cotton T-Shirt,Fashion,3.0,499.0,1497.0,2024-04-15,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,1497.0,0.0,False,False
+ORD100100,CUST1038,Skipping Rope,Sports,2.0,299.0,598.0,2025-02-09,UPI,Returned,Pune,False,False,False,False,False,False,False,False,598.0,0.0,False,False
+ORD100330,CUST1024,Cotton T-Shirt,Fashion,2.0,499.0,998.0,2025-01-16,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100155,CUST1158,Running Shoes,Fashion,3.0,2499.0,7497.0,2025-06-30,Credit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,7497.0,0.0,False,False
+ORD100008,CUST1146,Cycling Helmet,Sports,3.0,1299.0,3897.0,2024-11-18,Debit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,3897.0,0.0,False,False
+ORD100390,CUST1154,Keyboard,Electronics,4.0,1199.0,4796.0,2025-03-21,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100351,CUST1110,USB-C Hub,Electronics,4.0,1499.0,5996.0,2024-12-10,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,5996.0,0.0,False,False
+ORD100127,CUST1097,Yoga Mat,Sports,4.0,799.0,3196.0,2025-10-20,Cash on Delivery,Delivered,Chennai,False,False,False,False,False,False,False,False,3196.0,0.0,False,False
+ORD100307,CUST1069,Yoga Mat,Sports,2.0,799.0,1598.0,2025-10-29,Credit Card,Processing,Jaipur,False,False,False,False,False,False,False,False,1598.0,0.0,False,False
+ORD100080,CUST1142,Wrist Watch,Fashion,4.0,2199.0,8796.0,2025-10-07,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,8796.0,0.0,False,False
+ORD100198,CUST1012,Cycling Helmet,Sports,4.0,1299.0,5196.0,2025-07-30,Debit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100210,CUST1020,Water Bottle,Home & Kitchen,3.0,399.0,1197.0,2024-12-14,Debit Card,Returned,Lucknow,False,False,False,False,False,False,False,False,1197.0,0.0,False,False
+ORD100340,CUST1075,Sunscreen,Beauty,4.0,399.0,1596.0,2025-07-14,Credit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100366,CUST1092,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2024-11-05,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100245,CUST1114,Sunscreen,Beauty,4.0,385.0,1540.0,2024-10-01,Debit Card,Processing,Pune,False,False,False,False,False,False,False,False,1540.0,0.0,False,False
+ORD100069,CUST1058,Denim Jeans,Fashion,3.0,1799.0,5397.0,2025-10-25,Cash on Delivery,Processing,Bengaluru,False,False,False,False,False,False,False,False,5397.0,0.0,False,False
+ORD100246,CUST1035,Backpack,Fashion,3.0,1399.0,4197.0,2025-10-18,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100095,CUST1144,Bedsheet Set,Home & Kitchen,1.0,1199.0,1199.0,2024-01-12,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100368,CUST1079,Desk Lamp,Home & Kitchen,2.0,899.0,1798.0,2025-05-13,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,1798.0,0.0,False,False
+ORD100266,CUST1043,Backpack,Fashion,3.0,1399.0,4197.0,2025-05-04,UPI,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100269,CUST1027,Wireless Mouse,Electronics,1.0,699.0,699.0,2024-05-23,UPI,Processing,Mumbai,False,False,False,False,False,False,False,False,699.0,0.0,False,False
+ORD100285,CUST1086,Water Bottle,Home & Kitchen,1.0,391.6,391.6,2025-02-04,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,391.6,0.0,False,False
+ORD100323,CUST1013,Moisturizer,Beauty,4.0,499.0,1996.0,2025-08-11,Debit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,1996.0,0.0,False,False
+ORD100019,CUST1028,Bedsheet Set,Home & Kitchen,2.0,1199.0,2398.0,2024-11-09,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100402,CUST1148,Power Bank,Electronics,3.0,1299.0,3897.0,2024-11-05,Credit Card,Delivered,Pune,False,False,False,False,False,False,False,False,3897.0,0.0,False,False
+ORD100090,CUST1049,Cotton T-Shirt,Fashion,1.0,499.0,499.0,2025-09-27,Debit Card,Shipped,Delhi,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100141,CUST1052,Cookware Set,Home & Kitchen,1.0,2799.0,2799.0,2024-12-02,Net Banking,Delivered,Chennai,False,False,False,False,False,False,False,False,2799.0,0.0,False,False
+ORD100079,CUST1071,Hair Serum,Beauty,4.0,599.0,2396.0,2025-02-28,Net Banking,Delivered,Chennai,False,False,False,False,False,False,False,False,2396.0,0.0,False,False
+ORD100325,CUST1036,Keyboard,Electronics,2.0,1199.0,2398.0,2025-03-04,Credit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100066,CUST1114,Yoga Mat,Sports,2.0,799.0,1598.0,2024-10-31,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,1598.0,0.0,False,False
+ORD100195,CUST1049,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2025-08-24,Unknown,Delivered,Kolkata,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100297,CUST1018,Cricket Kit,Sports,1.0,3499.0,3499.0,2024-03-30,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,3499.0,0.0,False,False
+ORD100345,CUST1142,Desk Lamp,Home & Kitchen,2.0,899.0,1798.0,2025-09-10,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1798.0,0.0,False,False
+ORD100059,CUST1126,Storage Organizer,Home & Kitchen,3.0,649.0,1947.0,2025-03-04,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,1947.0,0.0,False,False
+ORD100043,CUST1032,Cricket Kit,Sports,4.0,3499.0,13996.0,2025-12-04,Cash on Delivery,Delivered,Bengaluru,False,False,False,False,False,False,False,False,13996.0,0.0,False,False
+ORD100079,CUST1071,Cookware Set,Home & Kitchen,4.0,2799.0,11196.0,2025-02-28,Net Banking,Delivered,Chennai,False,False,False,False,False,False,False,False,11196.0,0.0,False,False
+ORD100125,CUST1154,Cookware Set,Home & Kitchen,2.0,2799.0,5598.0,2024-02-23,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,5598.0,0.0,False,False
+ORD100367,CUST1094,Shampoo,Beauty,3.0,349.0,1047.0,2024-11-19,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,1047.0,0.0,False,False
+ORD100046,CUST1139,Yoga Mat,Sports,4.0,799.0,3196.0,2025-04-22,UPI,Processing,Jaipur,False,False,False,False,False,False,False,False,3196.0,0.0,False,False
+ORD100352,CUST1153,Storage Organizer,Home & Kitchen,2.0,649.0,1298.0,2024-02-22,Cash on Delivery,Delivered,Lucknow,False,False,False,False,False,False,False,False,1298.0,0.0,False,False
+ORD100407,CUST1077,Cotton T-Shirt,Fashion,2.0,499.0,998.0,2024-09-13,Cash on Delivery,Delivered,Kolkata,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100053,CUST1028,Cotton T-Shirt,Fashion,3.0,499.0,1497.0,2025-08-15,Net Banking,Delivered,Pune,False,False,False,False,False,False,False,False,1497.0,0.0,False,False
+ORD100204,CUST1111,Cycling Helmet,Sports,3.0,1299.0,3897.0,2024-02-07,Cash on Delivery,Delivered,Mumbai,False,False,False,False,False,False,False,False,3897.0,0.0,False,False
+ORD100092,CUST1066,Bluetooth Speaker,Electronics,0.0,1899.0,3798.0,2025-08-05,Debit Card,Delivered,Delhi,False,False,False,False,False,False,True,False,0.0,3798.0,True,False
+ORD100224,CUST1101,Wireless Mouse,Electronics,2.0,699.0,1398.0,2025-04-19,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,1398.0,0.0,False,False
+ORD100215,CUST1144,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-05-09,Credit Card,Shipped,Lucknow,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100282,CUST1045,Backpack,Fashion,3.0,1399.0,4197.0,2025-07-29,Cash on Delivery,Delivered,Lucknow,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100217,CUST1035,Bedsheet Set,Home & Kitchen,3.0,1199.0,3597.0,2024-07-11,Net Banking,Delivered,Pune,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100351,CUST1110,Cotton T-Shirt,Fashion,2.0,499.0,998.0,2024-12-10,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,True,998.0,0.0,False,False
+ORD100235,CUST1029,Yoga Mat,Sports,4.0,799.0,3196.0,2025-09-08,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,3196.0,0.0,False,False
+ORD100362,CUST1035,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2025-04-02,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100176,CUST1140,Desk Lamp,Home & Kitchen,1.0,899.0,899.0,2025-06-20,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,899.0,0.0,False,False
+ORD100269,CUST1027,Running Shoes,Fashion,4.0,2499.0,9996.0,2024-05-23,UPI,Processing,Mumbai,False,False,False,False,False,False,False,False,9996.0,0.0,False,False
+ORD100119,CUST1050,Wrist Watch,Fashion,2.0,2199.0,4398.0,2024-12-23,Debit Card,Processing,Chennai,False,False,False,False,False,False,False,False,4398.0,0.0,False,False
+ORD100178,CUST1104,Backpack,Fashion,3.0,1399.0,4197.0,2025-03-13,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100064,CUST1123,Bluetooth Speaker,Electronics,2.0,1899.0,3798.0,2024-04-26,Credit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,3798.0,0.0,False,False
+ORD100039,CUST1001,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2024-07-11,UPI,Shipped,Delhi,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100251,CUST1034,Face Wash,Beauty,1.0,249.0,249.0,2025-01-31,Credit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,249.0,0.0,False,False
+ORD100349,CUST1074,Storage Organizer,Home & Kitchen,1.0,600.59,600.59,2025-11-11,Net Banking,Delivered,Pune,False,False,False,False,False,False,False,False,600.59,0.0,False,False
+ORD100227,CUST1119,Face Wash,Beauty,2.0,249.0,498.0,2024-08-25,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100261,CUST1003,Backpack,Fashion,3.0,1399.0,4197.0,2025-12-01,UPI,Shipped,Hyderabad,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100330,CUST1024,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2025-01-16,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100389,CUST1042,Yoga Mat,Sports,2.0,799.0,1598.0,2024-12-04,Credit Card,Shipped,Hyderabad,False,False,False,False,False,False,False,False,1598.0,0.0,False,False
+ORD100100,CUST1038,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2025-02-09,UPI,Returned,Pune,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100373,CUST1133,Water Bottle,Home & Kitchen,3.0,399.0,1197.0,2025-04-01,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,1197.0,0.0,False,False
+ORD100387,CUST1102,Cycling Helmet,Sports,4.0,1299.0,5196.0,2024-07-27,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100034,CUST1103,Cricket Kit,Sports,3.0,3499.0,10497.0,2024-02-12,Cash on Delivery,Returned,Delhi,False,False,False,False,False,False,False,False,10497.0,0.0,False,False
+ORD100269,CUST1027,Power Bank,Electronics,3.0,1299.0,3897.0,2024-05-23,UPI,Processing,Mumbai,False,False,False,False,False,False,False,False,3897.0,0.0,False,False
+ORD100383,CUST1111,Backpack,Fashion,4.0,1399.0,5596.0,2025-06-18,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,5596.0,0.0,False,False
+ORD100040,CUST1055,USB-C Hub,Electronics,3.0,1499.0,4497.0,2025-07-06,Cash on Delivery,Returned,Ahmedabad,False,False,False,False,False,False,False,False,4497.0,0.0,False,False
+ORD100102,CUST1057,Bedsheet Set,Home & Kitchen,1.0,1191.44,1191.44,2025-09-21,Debit Card,Cancelled,Pune,False,False,False,False,False,False,False,False,1191.44,0.0,False,False
+ORD100132,CUST1133,Dumbbell Set,Sports,4.0,1599.0,6396.0,2024-07-05,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,6396.0,0.0,False,False
+ORD100005,CUST1159,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2025-05-01,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100411,CUST1157,Denim Jeans,Fashion,3.0,1799.0,5397.0,2025-08-08,Cash on Delivery,Delivered,Jaipur,False,False,False,False,False,False,False,False,5397.0,0.0,False,False
+ORD100232,CUST1126,Water Bottle,Home & Kitchen,4.0,399.0,1596.0,2024-10-22,UPI,Processing,Bengaluru,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100047,CUST1091,Cycling Helmet,Sports,2.0,1299.0,2598.0,2024-01-11,Cash on Delivery,Returned,Jaipur,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100372,CUST1124,Desk Lamp,Home & Kitchen,1.0,899.0,899.0,2025-02-01,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,899.0,0.0,False,False
+ORD100305,CUST1153,Desk Lamp,Home & Kitchen,3.0,899.0,2697.0,2025-01-04,Net Banking,Delivered,Bengaluru,False,False,False,False,False,False,False,False,2697.0,0.0,False,False
+ORD100124,CUST1088,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2024-03-27,Debit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100392,CUST1133,Wrist Watch,Fashion,2.0,2199.0,4398.0,2024-10-19,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,4398.0,0.0,False,False
+ORD100293,CUST1069,Storage Organizer,Home & Kitchen,4.0,649.0,2596.0,2025-07-31,UPI,Shipped,Pune,False,False,False,False,False,False,False,False,2596.0,0.0,False,False
+ORD100197,CUST1132,Desk Lamp,Home & Kitchen,3.0,899.0,2697.0,2025-05-24,UPI,Returned,Ahmedabad,False,False,False,False,False,False,False,False,2697.0,0.0,False,False
+ORD100360,CUST1137,USB-C Hub,Electronics,1.0,1499.0,1499.0,2024-01-07,UPI,Shipped,Lucknow,False,False,False,False,False,False,False,False,1499.0,0.0,False,False
+ORD100271,CUST1147,Desk Lamp,Home & Kitchen,2.0,899.0,1798.0,2025-03-19,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,1798.0,0.0,False,False
+ORD100021,CUST1125,Keyboard,Electronics,3.0,1199.0,3597.0,2025-07-05,Cash on Delivery,Cancelled,Hyderabad,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100130,CUST1115,Bedsheet Set,Home & Kitchen,4.0,1199.0,4796.0,2024-08-27,UPI,Returned,Kolkata,False,False,False,False,False,False,False,False,4796.0,0.0,False,False
+ORD100382,CUST1130,Yoga Mat,Sports,1.0,799.0,587.96,2025-05-03,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,799.0,-211.04,True,True
+ORD100274,CUST1092,Bedsheet Set,Home & Kitchen,3.0,1199.0,3597.0,2025-06-05,Cash on Delivery,Delivered,Kolkata,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100120,CUST1020,Cycling Helmet,Sports,3.0,1299.0,3897.0,2024-06-30,Credit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,3897.0,0.0,False,False
+,CUST1150,Wrist Watch,Fashion,1.0,2199.0,2199.0,2024-10-28,Cash on Delivery,Delivered,Ahmedabad,True,False,False,False,False,False,False,False,2199.0,0.0,False,False
+ORD100402,CUST1148,Backpack,Fashion,1.0,1399.0,1399.0,2024-11-05,Credit Card,Delivered,Pune,False,False,False,False,False,False,False,False,1399.0,0.0,False,False
+ORD100375,CUST1058,Hair Serum,Beauty,1.0,599.0,599.0,2025-12-06,Credit Card,Processing,Jaipur,False,False,False,False,False,False,False,False,599.0,0.0,False,False
+ORD100158,CUST1124,Cookware Set,Home & Kitchen,4.0,2799.0,11196.0,2025-04-20,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,11196.0,0.0,False,False
+ORD100272,CUST1115,Moisturizer,Beauty,4.0,466.03,1864.12,2024-01-06,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,1864.12,0.0,False,False
+ORD100391,CUST1134,Moisturizer,Beauty,1.0,499.0,499.0,2024-10-20,UPI,Shipped,Lucknow,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100319,CUST1004,Running Shoes,Fashion,3.0,2499.0,7497.0,2024-11-25,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,7497.0,0.0,False,False
+ORD100419,CUST1141,Backpack,Fashion,4.0,1399.0,5596.0,2025-01-17,Credit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,5596.0,0.0,False,False
+ORD100110,CUST1069,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2024-01-30,UPI,Shipped,Bengaluru,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100328,CUST1060,USB-C Hub,Electronics,3.0,1499.0,4497.0,2025-12-04,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,4497.0,0.0,False,False
+ORD100221,CUST1036,Hair Serum,Beauty,4.0,599.0,2396.0,2025-10-10,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,2396.0,0.0,False,False
+ORD100413,CUST1065,Hair Serum,Beauty,1.0,580.49,580.49,2024-03-22,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,580.49,0.0,False,False
+ORD100222,CUST1108,Denim Jeans,Fashion,2.0,1799.0,3598.0,2025-10-07,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,3598.0,0.0,False,False
+ORD100028,CUST1136,Denim Jeans,Fashion,1.0,1799.0,1799.0,2024-09-01,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,1799.0,0.0,False,False
+ORD100287,CUST1019,Desk Lamp,Home & Kitchen,4.0,899.0,3596.0,2024-04-02,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,3596.0,0.0,False,False
+ORD100082,CUST1113,Cotton T-Shirt,Fashion,4.0,499.0,1996.0,2024-12-04,Cash on Delivery,Delivered,Kolkata,False,False,False,False,False,False,False,False,1996.0,0.0,False,False
+ORD100163,CUST1141,Hair Serum,Beauty,1.0,533.78,533.78,2024-10-13,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,533.78,0.0,False,False
+ORD100288,CUST1020,Keyboard,Electronics,2.0,1199.0,2398.0,2025-07-14,UPI,Returned,Mumbai,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100376,CUST1036,Running Shoes,Fashion,2.0,2499.0,4998.0,2025-03-26,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,4998.0,0.0,False,False
+ORD100294,CUST1151,Cricket Kit,Sports,2.0,3499.0,6998.0,2024-08-20,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100371,CUST1062,Cycling Helmet,Sports,2.0,1299.0,2598.0,2025-09-20,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100110,CUST1069,Cricket Kit,Sports,1.0,3499.0,3499.0,2024-01-30,UPI,Shipped,Bengaluru,False,False,False,False,False,False,False,False,3499.0,0.0,False,False
+ORD100104,CUST1150,Cycling Helmet,Sports,4.0,1299.0,5196.0,2025-07-15,Credit Card,Delivered,Chennai,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100212,CUST1076,Backpack,Fashion,3.0,1399.0,4197.0,2024-09-09,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100193,CUST1138,Face Wash,Beauty,4.0,249.0,996.0,2025-04-29,Cash on Delivery,Delivered,Hyderabad,False,False,False,False,False,False,False,False,996.0,0.0,False,False
+ORD100403,CUST1118,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-11-19,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100363,CUST1002,Denim Jeans,Fashion,2.0,1799.0,3598.0,2025-08-09,Credit Card,Unknown,Lucknow,False,False,False,False,False,False,False,False,3598.0,0.0,False,False
+ORD100001,CUST1029,Yoga Mat,Sports,4.0,701.61,2806.44,2024-01-26,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,2806.44,0.0,False,False
+ORD100238,CUST1132,USB-C Hub,Electronics,-2.0,1499.0,2998.0,2025-11-26,UPI,Shipped,Mumbai,False,False,False,False,False,False,True,False,-2998.0,5996.0,True,False
+ORD100273,CUST1036,Yoga Mat,Sports,4.0,799.0,3196.0,2025-05-03,Debit Card,Shipped,Hyderabad,False,False,False,False,False,False,False,False,3196.0,0.0,False,False
+ORD100218,CUST1153,Desk Lamp,Home & Kitchen,4.0,899.0,3596.0,,UPI,Cancelled,Delhi,False,False,False,False,False,True,False,False,3596.0,0.0,False,False
+ORD100128,CUST1055,Water Bottle,Home & Kitchen,1.0,399.0,399.0,2024-12-15,UPI,Returned,Ahmedabad,False,False,False,False,False,False,False,False,399.0,0.0,False,False
+ORD100379,CUST1047,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2025-06-13,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100129,CUST1159,Backpack,Fashion,3.0,1399.0,4197.0,2024-05-14,Credit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100328,CUST1060,Bedsheet Set,Home & Kitchen,1.0,1199.0,1199.0,2025-12-04,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100216,,Hair Serum,Beauty,2.0,599.0,1198.0,2024-06-20,UPI,Delivered,Jaipur,False,True,False,False,False,False,False,False,1198.0,0.0,False,False
+ORD100161,CUST1128,Cricket Kit,Sports,3.0,3499.0,10497.0,2024-01-24,Net Banking,Delivered,Mumbai,False,False,False,False,False,False,False,False,10497.0,0.0,False,False
+ORD100171,CUST1102,Bedsheet Set,Home & Kitchen,3.0,1199.0,3597.0,2024-12-19,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100114,CUST1154,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-02-26,UPI,Cancelled,Pune,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100244,CUST1043,Wrist Watch,Fashion,2.0,2199.0,4398.0,2024-02-23,Debit Card,Shipped,Jaipur,False,False,False,False,False,False,False,False,4398.0,0.0,False,False
+ORD100307,CUST1069,Cookware Set,Home & Kitchen,4.0,2799.0,11196.0,2025-10-29,Credit Card,Processing,Jaipur,False,False,False,False,False,False,False,False,11196.0,0.0,False,False
+ORD100206,CUST1009,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2024-05-04,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100343,CUST1124,Keyboard,Electronics,3.0,1199.0,3597.0,2025-04-06,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100136,CUST1074,Cricket Kit,Sports,1.0,3499.0,3499.0,2024-08-31,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,3499.0,0.0,False,False
+ORD100170,CUST1064,Desk Lamp,Home & Kitchen,4.0,899.0,3596.0,2024-12-10,UPI,Cancelled,Kolkata,False,False,False,False,False,False,False,False,3596.0,0.0,False,False
+ORD100107,CUST1022,Shampoo,Beauty,4.0,349.0,1396.0,2024-05-04,UPI,Shipped,Jaipur,False,False,False,False,False,False,False,False,1396.0,0.0,False,False
+ORD100241,CUST1137,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2025-11-02,Net Banking,Processing,Hyderabad,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100358,CUST1019,Bluetooth Speaker,Electronics,3.0,1899.0,5697.0,2024-06-06,Credit Card,Delivered,Pune,False,False,False,False,False,False,False,False,5697.0,0.0,False,False
+ORD100242,CUST1034,Backpack,Fashion,4.0,1591.24,6364.96,2025-02-08,Cash on Delivery,Cancelled,Ahmedabad,False,False,False,False,False,False,False,False,6364.96,0.0,False,False
+ORD100308,CUST1090,Cricket Kit,Sports,1.0,4023.25,4023.25,2025-04-15,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,4023.25,0.0,False,False
+ORD100078,CUST1040,Sunscreen,Beauty,2.0,399.0,798.0,2025-05-25,Credit Card,Unknown,Delhi,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100008,CUST1146,Sunscreen,Beauty,3.0,399.0,1197.0,2024-11-18,Debit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,True,1197.0,0.0,False,False
+ORD100349,CUST1074,Storage Organizer,Home & Kitchen,2.0,649.0,1298.0,2025-11-11,Net Banking,Delivered,Pune,False,False,False,False,False,False,False,False,1298.0,0.0,False,False
+ORD100348,CUST1076,Dumbbell Set,Sports,4.0,1599.0,6396.0,2024-07-27,UPI,Processing,Kolkata,False,False,False,False,False,False,False,False,6396.0,0.0,False,False
+ORD100122,CUST1019,Yoga Mat,Sports,4.0,799.0,3196.0,2024-11-13,Credit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,3196.0,0.0,False,False
+ORD100108,CUST1014,Backpack,Fashion,2.0,1399.0,2798.0,2024-10-21,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,2798.0,0.0,False,False
+ORD100334,CUST1099,Wrist Watch,Fashion,4.0,2199.0,8796.0,2024-01-06,Cash on Delivery,Delivered,Kolkata,False,False,False,False,False,False,False,False,8796.0,0.0,False,False
+ORD100011,CUST1142,Water Bottle,Home & Kitchen,3.0,399.0,1197.0,2024-12-01,Debit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,1197.0,0.0,False,False
+ORD100408,CUST1122,Cycling Helmet,Sports,3.0,1299.0,3897.0,2025-06-10,Unknown,Delivered,Mumbai,False,False,False,False,False,False,False,False,3897.0,0.0,False,False
+ORD100089,CUST1028,Yoga Mat,Sports,4.0,799.0,3196.0,2024-08-30,Debit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,3196.0,0.0,False,False
+ORD100417,,Dumbbell Set,Sports,3.0,1599.0,4797.0,2024-11-11,Credit Card,Delivered,Chennai,False,True,False,False,False,False,False,False,4797.0,0.0,False,False
+ORD100161,CUST1128,Keyboard,Electronics,2.0,1199.0,2398.0,2024-01-24,Net Banking,Delivered,Mumbai,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100205,CUST1069,Denim Jeans,Fashion,1.0,1799.0,1799.0,2025-10-02,Credit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,1799.0,0.0,False,False
+ORD100170,CUST1064,Storage Organizer,Home & Kitchen,3.0,649.0,1947.0,2024-12-10,UPI,Cancelled,Kolkata,False,False,False,False,False,False,False,False,1947.0,0.0,False,False
+ORD100173,CUST1121,Moisturizer,Beauty,4.0,499.0,1996.0,2024-12-04,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1996.0,0.0,False,False
+ORD100029,CUST1054,Water Bottle,Home & Kitchen,1.0,399.0,399.0,2024-12-17,Debit Card,Processing,Hyderabad,False,False,False,False,False,False,False,False,399.0,0.0,False,False
+ORD100164,CUST1086,Storage Organizer,Home & Kitchen,3.0,649.0,1947.0,2025-04-30,Credit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,1947.0,0.0,False,False
+ORD100050,CUST1047,Shampoo,Beauty,4.0,349.0,1396.0,2024-02-21,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1396.0,0.0,False,False
+ORD100167,CUST1150,Sunscreen,Beauty,2.0,452.65,905.3,2025-06-05,Credit Card,Shipped,Bengaluru,False,False,False,False,False,False,False,False,905.3,0.0,False,False
+ORD100190,CUST1012,Bluetooth Speaker,Electronics,3.0,1899.0,5697.0,2025-02-15,UPI,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,5697.0,0.0,False,False
+ORD100249,CUST1007,Shampoo,Beauty,1.0,349.0,349.0,2025-05-11,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,349.0,0.0,False,False
+ORD100200,CUST1126,Cricket Kit,Sports,2.0,3499.0,6998.0,2025-04-16,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,6998.0,0.0,False,False
+ORD100088,CUST1089,Desk Lamp,Home & Kitchen,4.0,899.0,3596.0,2025-08-24,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,3596.0,0.0,False,False
+ORD100095,CUST1144,USB-C Hub,Electronics,4.0,1499.0,5996.0,2024-01-12,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,5996.0,0.0,False,False
+ORD100224,CUST1101,Face Wash,Beauty,3.0,249.0,747.0,2025-04-19,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,747.0,0.0,False,False
+ORD100060,CUST1136,Shampoo,Beauty,3.0,349.0,1047.0,2024-12-18,Net Banking,Delivered,Jaipur,False,False,False,False,False,False,False,False,1047.0,0.0,False,False
+ORD100131,CUST1052,Storage Organizer,Home & Kitchen,1.0,649.0,649.0,2025-11-09,Unknown,Delivered,Bengaluru,False,False,False,False,False,False,False,False,649.0,0.0,False,False
+ORD100154,CUST1058,Skipping Rope,Sports,2.0,299.0,598.0,2024-12-20,Cash on Delivery,Processing,Kolkata,False,False,False,False,False,False,False,False,598.0,0.0,False,False
+ORD100283,CUST1076,Hair Serum,Beauty,1.0,599.0,599.0,2024-10-05,Debit Card,Cancelled,Bengaluru,False,False,False,False,False,False,False,False,599.0,0.0,False,False
+ORD100049,CUST1160,Keyboard,Electronics,2.0,1199.0,2398.0,2025-06-30,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100410,CUST1073,Running Shoes,Fashion,3.0,2499.0,7497.0,2024-12-29,Debit Card,Delivered,Chennai,False,False,False,False,False,False,False,False,7497.0,0.0,False,False
+ORD100033,CUST1028,Running Shoes,Fashion,1.0,2499.0,2499.0,2025-01-26,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,2499.0,0.0,False,False
+ORD100339,CUST1159,Bluetooth Speaker,Electronics,1.0,1899.0,1899.0,2025-06-09,Debit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,1899.0,0.0,False,False
+ORD100213,CUST1070,Cricket Kit,Sports,1.0,3345.65,3345.65,2024-04-14,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,3345.65,0.0,False,False
+ORD100290,CUST1093,Sunscreen,Beauty,1.0,359.6,359.6,2024-04-01,UPI,Processing,Unknown,False,False,False,False,False,False,False,False,359.6,0.0,False,False
+ORD100171,CUST1102,Running Shoes,Fashion,3.0,2499.0,7497.0,2024-12-19,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,7497.0,0.0,False,False
+ORD100410,CUST1073,Keyboard,Electronics,3.0,1199.0,3597.0,2024-12-29,Debit Card,Delivered,Chennai,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100301,CUST1114,Sunscreen,Beauty,4.0,399.0,1596.0,2024-11-24,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100141,CUST1052,Cricket Kit,Sports,3.0,3653.2,10959.6,2024-12-02,Net Banking,Delivered,Chennai,False,False,False,False,False,False,False,False,10959.599999999999,0.0,False,False
+ORD100162,CUST1094,Storage Organizer,Home & Kitchen,3.0,649.83,1949.49,2025-02-16,UPI,Delivered,Chennai,False,False,False,False,False,False,False,False,1949.4900000000002,-0.0,False,False
+ORD100112,CUST1146,Moisturizer,Beauty,4.0,499.0,1996.0,2025-02-09,Cash on Delivery,Delivered,Mumbai,False,False,False,False,False,False,False,False,1996.0,0.0,False,False
+ORD100357,CUST1050,Running Shoes,Fashion,4.0,2499.0,9996.0,2024-11-24,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,9996.0,0.0,False,False
+ORD100257,CUST1093,Power Bank,Electronics,1.0,1299.0,1299.0,2024-02-26,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100138,CUST1147,Power Bank,Electronics,1.0,1299.0,1299.0,2025-02-03,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100311,CUST1036,Face Wash,Beauty,2.0,249.0,498.0,2024-01-27,Net Banking,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100068,CUST1121,Dumbbell Set,Sports,4.0,1599.0,6396.0,2024-10-25,UPI,Shipped,Pune,False,False,False,False,False,False,False,False,6396.0,0.0,False,False
+ORD100261,CUST1003,Sunscreen,Beauty,2.0,399.0,798.0,2025-01-12,UPI,Shipped,Hyderabad,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100091,CUST1113,,Home & Kitchen,2.0,1199.0,2398.0,2024-04-02,Credit Card,Delivered,Lucknow,False,False,True,False,False,False,False,False,2398.0,0.0,False,False
+ORD100231,CUST1037,Backpack,Fashion,2.0,1399.0,2798.0,2025-07-06,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,2798.0,0.0,False,False
+ORD100123,CUST1147,Keyboard,Electronics,1.0,1199.0,1289.02,2025-10-29,UPI,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1199.0,90.02,True,True
+ORD100043,CUST1032,Skipping Rope,Sports,4.0,299.0,1196.0,2025-12-04,Cash on Delivery,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1196.0,0.0,False,False
+ORD100036,CUST1081,Denim Jeans,Fashion,1.0,1799.0,1799.0,2025-03-22,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,1799.0,0.0,False,False
+ORD100278,CUST1145,Wireless Mouse,Electronics,1.0,699.0,699.0,2024-05-25,Net Banking,Processing,Lucknow,False,False,False,False,False,False,False,False,699.0,0.0,False,False
+ORD100321,CUST1035,Running Shoes,Fashion,1.0,2499.0,2499.0,2024-12-16,Credit Card,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,2499.0,0.0,False,False
+ORD100166,CUST1095,Cycling Helmet,Sports,2.0,1299.0,2598.0,2024-05-12,Net Banking,Delivered,Mumbai,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100297,CUST1018,Cycling Helmet,Sports,4.0,1299.0,5196.0,2024-03-30,Credit Card,Unknown,Jaipur,False,False,False,False,False,False,False,False,5196.0,0.0,False,False
+ORD100279,CUST1057,Denim Jeans,Fashion,2.0,1799.0,3598.0,2024-01-21,Credit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,3598.0,0.0,False,False
+ORD100145,CUST1094,Shampoo,Beauty,3.0,349.0,1047.0,2025-05-01,Net Banking,Delivered,Jaipur,False,False,False,False,False,False,False,False,1047.0,0.0,False,False
+ORD100159,CUST1120,Hair Serum,Beauty,4.0,599.0,2396.0,2024-05-05,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,2396.0,0.0,False,False
+ORD100038,CUST1084,Sunscreen,Beauty,3.0,399.0,1197.0,2025-02-16,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1197.0,0.0,False,False
+ORD100087,CUST1118,Dumbbell Set,Sports,1.0,1599.0,1599.0,2024-09-18,Cash on Delivery,Delivered,Pune,False,False,False,False,False,False,False,False,1599.0,0.0,False,False
+ORD100320,CUST1027,Cycling Helmet,Sports,3.0,1299.0,3897.0,2025-01-27,Debit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,3897.0,0.0,False,False
+ORD100225,CUST1090,Water Bottle,Home & Kitchen,1.0,380.22,380.22,2025-02-05,Credit Card,Shipped,Mumbai,False,False,False,False,False,False,False,False,380.22,0.0,False,False
+ORD100051,CUST1021,Running Shoes,Fashion,1.0,2499.0,2499.0,2025-04-26,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,2499.0,0.0,False,False
+ORD100228,CUST1110,Power Bank,Electronics,1.0,1299.0,1299.0,2025-02-02,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100268,CUST1092,Cotton T-Shirt,Fashion,4.0,499.0,1996.0,2025-09-02,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,1996.0,0.0,False,False
+ORD100016,CUST1151,USB-C Hub,Electronics,1.0,1499.0,1499.0,2024-08-13,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,1499.0,0.0,False,False
+ORD100337,CUST1128,Wireless Mouse,Electronics,3.0,699.0,2097.0,2025-10-31,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,2097.0,0.0,False,False
+ORD100151,CUST1023,Moisturizer,Beauty,1.0,499.0,499.0,2024-08-03,Credit Card,Shipped,Delhi,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100189,CUST1029,Keyboard,Electronics,1.0,1199.0,1199.0,2024-02-02,Debit Card,Cancelled,Jaipur,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100045,CUST1139,Cotton T-Shirt,Fashion,4.0,499.0,1996.0,2024-03-23,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,1996.0,0.0,False,False
+ORD100412,CUST1069,Cotton T-Shirt,Fashion,2.0,499.0,998.0,2025-11-09,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100072,CUST1069,Shampoo,Beauty,2.0,349.0,698.0,2025-08-13,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,698.0,0.0,False,False
+ORD100065,CUST1078,Dumbbell Set,Sports,4.0,1599.0,6396.0,2024-03-28,UPI,Shipped,Hyderabad,False,False,False,False,False,False,False,False,6396.0,0.0,False,False
+ORD100126,CUST1150,Sunscreen,Beauty,1.0,399.0,399.0,2025-10-11,Cash on Delivery,Delivered,Bengaluru,False,False,False,False,False,False,False,False,399.0,0.0,False,False
+ORD100338,CUST1144,Backpack,Fashion,3.0,1399.0,4197.0,2024-07-30,Net Banking,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100340,CUST1075,Dumbbell Set,Sports,2.0,1599.0,3198.0,2025-07-14,Credit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,3198.0,0.0,False,False
+ORD100193,CUST1138,Cycling Helmet,Sports,2.0,1299.0,2598.0,2025-04-29,Cash on Delivery,Delivered,Hyderabad,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100234,CUST1008,Hair Serum,Beauty,4.0,599.0,2396.0,2024-08-13,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,2396.0,0.0,False,False
+ORD100270,CUST1114,Keyboard,Electronics,1.0,1199.0,1199.0,2024-11-05,Cash on Delivery,Processing,Mumbai,False,False,False,False,False,False,False,False,1199.0,0.0,False,False
+ORD100081,CUST1106,Sunscreen,Beauty,4.0,399.0,1596.0,2024-02-14,Debit Card,Shipped,Chennai,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100026,CUST1077,Cycling Helmet,Sports,1.0,1187.22,1187.22,2025-04-13,Net Banking,Cancelled,Chennai,False,False,False,False,False,False,False,False,1187.22,0.0,False,False
+ORD100091,CUST1113,Skipping Rope,Sports,3.0,299.0,897.0,2024-04-02,Credit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,897.0,0.0,False,False
+ORD100134,CUST1096,Desk Lamp,Home & Kitchen,2.0,1011.57,2023.14,2024-08-17,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,2023.14,0.0,False,False
+ORD100182,CUST1153,Yoga Mat,Sports,1.0,799.0,799.0,2024-03-24,Credit Card,Shipped,Kolkata,False,False,False,False,False,False,False,False,799.0,0.0,False,False
+ORD100073,CUST1112,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2025-12-10,Net Banking,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100017,CUST1072,Moisturizer,Beauty,2.0,499.0,998.0,2025-11-16,UPI,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100068,CUST1121,Face Wash,Beauty,2.0,249.0,498.0,2024-10-25,UPI,Shipped,Pune,False,False,False,False,False,False,False,False,498.0,0.0,False,False
+ORD100030,CUST1071,Wireless Mouse,Electronics,2.0,699.0,1398.0,2024-02-15,UPI,Delivered,Pune,False,False,False,False,False,False,False,False,1398.0,0.0,False,False
+ORD100070,CUST1120,Power Bank,Electronics,1.0,1299.0,1299.0,2024-07-11,Net Banking,Delivered,Jaipur,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100283,CUST1076,Storage Organizer,Home & Kitchen,2.0,649.0,1298.0,2024-10-05,Debit Card,Cancelled,Bengaluru,False,False,False,False,False,False,False,False,1298.0,0.0,False,False
+ORD100250,CUST1062,Yoga Mat,Sports,3.0,799.0,2397.0,2025-05-21,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,2397.0,0.0,False,False
+ORD100028,CUST1136,Dumbbell Set,Sports,3.0,1599.0,4797.0,2024-09-01,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,4797.0,0.0,False,False
+ORD100188,CUST1077,Shampoo,Beauty,2.0,349.0,698.0,2025-04-19,Credit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,698.0,0.0,False,False
+ORD100240,CUST1024,Keyboard,Electronics,3.0,1199.0,3597.0,2025-02-16,Debit Card,Shipped,Kolkata,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100299,CUST1125,Cycling Helmet,Sports,4.0,1450.82,5803.28,2025-08-08,Credit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,5803.28,0.0,False,False
+ORD100062,CUST1050,Denim Jeans,Fashion,1.0,1799.0,1799.0,2024-10-30,Credit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1799.0,0.0,False,False
+ORD100262,CUST1105,USB-C Hub,Electronics,1.0,1499.0,1499.0,2024-01-25,Credit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1499.0,0.0,False,False
+ORD100155,CUST1158,Yoga Mat,Sports,1.0,799.0,799.0,2025-06-30,Credit Card,Delivered,Mumbai,False,False,False,False,False,False,False,False,799.0,0.0,False,False
+ORD100191,CUST1037,Dumbbell Set,Sports,4.0,1599.0,6396.0,2025-07-11,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,6396.0,0.0,False,False
+ORD100298,CUST1039,Skipping Rope,Sports,4.0,299.0,1196.0,2024-05-31,Debit Card,Shipped,Lucknow,False,False,False,False,False,False,False,False,1196.0,0.0,False,False
+ORD100286,CUST1108,Keyboard,Electronics,2.0,1199.0,2398.0,2024-06-19,Credit Card,Delivered,Jaipur,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100161,CUST1128,Wrist Watch,Fashion,3.0,2054.76,6164.28,2024-01-24,Net Banking,Delivered,Mumbai,False,False,False,False,False,False,False,False,6164.280000000001,-0.0,False,False
+ORD100165,CUST1158,Skipping Rope,Sports,4.0,299.0,1196.0,2024-02-11,UPI,Processing,Lucknow,False,False,False,False,False,False,False,False,1196.0,0.0,False,False
+ORD100027,CUST1068,Backpack,Fashion,3.0,1399.0,4197.0,2024-05-15,Cash on Delivery,Processing,Chennai,False,False,False,False,False,False,False,False,4197.0,0.0,False,False
+ORD100196,CUST1053,Skipping Rope,Sports,3.0,299.0,897.0,2025-10-02,Credit Card,Shipped,Hyderabad,False,False,False,False,False,False,False,False,897.0,0.0,False,False
+ORD100142,CUST1112,Moisturizer,Beauty,3.0,499.0,1497.0,2025-02-13,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,1497.0,0.0,False,False
+ORD100309,CUST1096,USB-C Hub,Electronics,3.0,1499.0,4497.0,2025-07-28,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,4497.0,0.0,False,False
+ORD100156,CUST1148,Hair Serum,Beauty,3.0,599.0,1797.0,2024-09-28,Debit Card,Delivered,Hyderabad,False,False,False,False,False,False,False,False,1797.0,0.0,False,False
+ORD100406,CUST1061,Backpack,Fashion,1.0,1399.0,1399.0,2025-07-22,Cash on Delivery,Delivered,Jaipur,False,False,False,False,False,False,False,False,1399.0,0.0,False,False
+ORD100259,CUST1010,Cookware Set,Home & Kitchen,1.0,2799.0,2799.0,2025-07-20,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,2799.0,0.0,False,False
+ORD100192,CUST1013,Denim Jeans,Fashion,4.0,1799.0,7196.0,2024-12-18,Cash on Delivery,Delivered,Jaipur,False,False,False,False,False,False,False,False,7196.0,0.0,False,False
+ORD100397,CUST1097,Running Shoes,Fashion,3.0,2499.0,7497.0,2025-07-30,Debit Card,Shipped,Ahmedabad,False,False,False,False,False,False,False,False,7497.0,0.0,False,False
+ORD100051,CUST1021,Cotton T-Shirt,Fashion,1.0,499.0,499.0,2025-04-26,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,499.0,0.0,False,False
+ORD100370,CUST1039,Desk Lamp,Home & Kitchen,4.0,899.0,3596.0,2025-09-01,UPI,Shipped,Jaipur,False,False,False,False,False,False,False,False,3596.0,0.0,False,False
+ORD100015,CUST1141,Cotton T-Shirt,Fashion,3.0,507.07,1521.21,2024-06-18,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1521.21,0.0,False,False
+ORD100359,CUST1148,Water Bottle,Home & Kitchen,4.0,399.0,1596.0,2024-08-21,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100138,CUST1147,Face Wash,Beauty,4.0,249.0,996.0,2025-02-03,Debit Card,Delivered,Bengaluru,False,False,False,False,False,False,False,False,996.0,0.0,False,False
+ORD100083,CUST1068,Hair Serum,Beauty,1.0,599.0,599.0,2024-12-12,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,599.0,0.0,False,False
+ORD100221,CUST1036,Face Wash,Beauty,4.0,249.0,996.0,2025-10-10,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,996.0,0.0,False,False
+ORD100344,CUST1088,Skipping Rope,Sports,3.0,299.0,897.0,,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,True,False,False,False,897.0,0.0,False,False
+ORD100179,CUST1002,Desk Lamp,Home & Kitchen,1.0,899.0,899.0,2024-09-24,UPI,Shipped,Jaipur,False,False,False,False,False,False,False,False,899.0,0.0,False,False
+ORD100237,CUST1146,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-12-25,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100414,CUST1022,Bedsheet Set,Home & Kitchen,2.0,1199.0,2398.0,2024-04-16,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,2398.0,0.0,False,False
+ORD100032,CUST1040,Sunscreen,Beauty,3.0,399.0,1197.0,2024-08-30,Net Banking,Processing,Bengaluru,False,False,False,False,False,False,False,True,1197.0,0.0,False,False
+ORD100409,CUST1106,Cycling Helmet,Sports,2.0,1299.0,2598.0,2024-04-05,Cash on Delivery,Returned,Chennai,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100048,CUST1070,Sunscreen,Beauty,4.0,399.0,1596.0,2025-03-22,UPI,Unknown,Ahmedabad,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100119,CUST1050,Cotton T-Shirt,Fashion,2.0,499.0,998.0,2024-12-23,Debit Card,Processing,Chennai,False,False,False,False,False,False,False,False,998.0,0.0,False,False
+ORD100395,CUST1071,USB-C Hub,Electronics,2.0,1499.0,2998.0,2024-08-19,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,2998.0,0.0,False,False
+ORD100278,CUST1145,Hair Serum,Beauty,3.0,599.0,1924.92,2024-05-25,Net Banking,Processing,Lucknow,False,False,False,False,False,False,False,False,1797.0,127.92,True,True
+ORD100381,CUST1088,Wireless Mouse,Electronics,2.0,699.0,1398.0,2025-09-04,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,1398.0,0.0,False,False
+ORD100101,CUST1033,Storage Organizer,Home & Kitchen,1.0,649.0,649.0,2025-03-07,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,649.0,0.0,False,False
+ORD100054,CUST1154,Water Bottle,Home & Kitchen,3.0,389.43,1168.29,2024-03-05,Cash on Delivery,Delivered,Lucknow,False,False,False,False,False,False,False,False,1168.29,0.0,False,False
+ORD100057,CUST1098,Cookware Set,Home & Kitchen,3.0,2799.0,8397.0,2024-10-12,Credit Card,Delivered,Pune,False,False,False,False,False,False,False,False,8397.0,0.0,False,False
+ORD100388,CUST1079,Bluetooth Speaker,Electronics,4.0,1899.0,7596.0,2025-08-14,Cash on Delivery,Delivered,Chennai,False,False,False,False,False,False,False,False,7596.0,0.0,False,False
+ORD100042,CUST1063,Cricket Kit,Sports,1.0,3499.0,3499.0,2024-05-31,Cash on Delivery,Processing,Pune,False,False,False,False,False,False,False,False,3499.0,0.0,False,False
+ORD100259,CUST1010,Power Bank,Electronics,1.0,1299.0,1299.0,2025-07-20,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100207,CUST1112,Yoga Mat,Sports,2.0,799.0,1598.0,2025-10-22,Credit Card,Processing,Chennai,False,False,False,False,False,False,False,False,1598.0,0.0,False,False
+ORD100414,CUST1022,Shampoo,Beauty,2.0,349.0,698.0,2024-04-16,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,698.0,0.0,False,False
+ORD100053,CUST1028,Moisturizer,Beauty,2.0,527.53,1055.06,2025-08-15,Net Banking,Delivered,Pune,False,False,False,False,False,False,False,False,1055.06,0.0,False,False
+ORD100184,CUST1117,Water Bottle,Home & Kitchen,4.0,399.0,1596.0,2024-05-15,Credit Card,Delivered,Kolkata,False,False,False,False,False,False,False,False,1596.0,0.0,False,False
+ORD100223,CUST1012,Wireless Mouse,Electronics,1.0,699.0,699.0,2025-07-30,Net Banking,Delivered,Jaipur,False,False,False,False,False,False,False,False,699.0,0.0,False,False
+ORD100157,CUST1078,Wireless Mouse,Electronics,2.0,699.0,1398.0,2025-09-05,Cash on Delivery,Shipped,Hyderabad,False,False,False,False,False,False,False,False,1398.0,0.0,False,False
+ORD100209,CUST1102,Hair Serum,Beauty,3.0,599.0,1797.0,2024-03-19,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,1797.0,0.0,False,False
+ORD100163,CUST1141,Desk Lamp,Home & Kitchen,2.0,899.0,1798.0,2024-10-13,Debit Card,Delivered,Lucknow,False,False,False,False,False,False,False,False,1798.0,0.0,False,False
+ORD100335,CUST1043,,,4.0,1599.0,6396.0,2024-03-17,UPI,Delivered,Ahmedabad,False,False,True,True,False,False,False,False,6396.0,0.0,False,False
+ORD100036,CUST1081,Power Bank,Electronics,2.0,1299.0,2598.0,2025-03-22,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,2598.0,0.0,False,False
+ORD100112,CUST1146,Wireless Mouse,Electronics,3.0,699.0,2097.0,2025-02-09,Cash on Delivery,Delivered,Mumbai,False,False,False,False,False,False,False,False,2097.0,0.0,False,False
+ORD100346,CUST1083,Face Wash,Beauty,1.0,222.51,222.51,2024-04-28,Credit Card,Delivered,Chennai,False,False,False,False,False,False,False,False,222.51,0.0,False,False
+ORD100209,CUST1102,Cotton T-Shirt,Fashion,3.0,489.58,1468.74,2024-03-19,UPI,Delivered,Delhi,False,False,False,False,False,False,False,False,1468.74,0.0,False,False
+ORD100370,CUST1039,Keyboard,Electronics,3.0,1199.0,3597.0,2025-09-01,UPI,Shipped,Jaipur,False,False,False,False,False,False,False,False,3597.0,0.0,False,False
+ORD100174,CUST1023,Bluetooth Speaker,Electronics,4.0,1899.0,7596.0,2025-10-29,UPI,Shipped,Lucknow,False,False,False,False,False,False,False,False,7596.0,0.0,False,False
+ORD100212,CUST1076,Wireless Mouse,Electronics,3.0,699.0,2097.0,2024-09-09,UPI,Delivered,Mumbai,False,False,False,False,False,False,False,False,2097.0,0.0,False,False
+ORD100177,CUST1118,Storage Organizer,Home & Kitchen,2.0,649.0,1298.0,2025-10-25,Debit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,1298.0,0.0,False,False
+ORD100248,CUST1099,Bluetooth Speaker,Electronics,3.0,1899.0,5697.0,2024-12-25,UPI,Delivered,Jaipur,False,False,False,False,False,False,False,False,5697.0,0.0,False,False
+ORD100256,CUST1033,Yoga Mat,Sports,4.0,799.0,3196.0,2024-02-10,Cash on Delivery,Delivered,Mumbai,False,False,False,False,False,False,False,False,3196.0,0.0,False,False
+ORD100295,CUST1021,,Beauty,2.0,399.0,798.0,2025-08-02,Credit Card,Cancelled,Pune,False,False,True,False,False,False,False,False,798.0,0.0,False,False
+ORD100332,CUST1034,Cookware Set,Home & Kitchen,1.0,2799.0,2799.0,2025-09-05,Unknown,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,2799.0,0.0,False,False
+ORD100035,CUST1030,Cricket Kit,Sports,3.0,3499.0,10497.0,2024-09-24,Debit Card,Returned,Bengaluru,False,False,False,False,False,False,False,False,10497.0,0.0,False,False
+ORD100086,CUST1145,Running Shoes,Fashion,4.0,2499.0,9996.0,2025-11-29,UPI,Delivered,Bengaluru,False,False,False,False,False,False,False,False,9996.0,0.0,False,False
+ORD100144,CUST1011,Face Wash,Beauty,2.0,269.81,539.62,2024-12-27,Net Banking,Delivered,Lucknow,False,False,False,False,False,False,False,False,539.62,0.0,False,False
+ORD100015,CUST1141,Dumbbell Set,Sports,3.0,1599.0,4797.0,2024-06-18,Credit Card,Delivered,Delhi,False,False,False,False,False,False,False,False,4797.0,0.0,False,False
+ORD100230,CUST1077,Water Bottle,Home & Kitchen,2.0,399.0,798.0,2025-09-21,UPI,Delivered,Lucknow,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100020,CUST1020,Wireless Mouse,Electronics,2.0,699.0,1398.0,2025-03-29,UPI,Delivered,Kolkata,False,False,False,False,False,False,False,False,1398.0,0.0,False,False
+ORD100211,CUST1116,Cricket Kit,Sports,1.0,3499.0,3499.0,2025-05-17,Credit Card,Cancelled,Hyderabad,False,False,False,False,False,False,False,False,3499.0,0.0,False,False
+ORD100298,CUST1039,Power Bank,Electronics,1.0,1299.0,1299.0,2024-05-31,Debit Card,Shipped,Lucknow,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100099,CUST1063,Dumbbell Set,Sports,2.0,1599.0,3198.0,2024-08-05,UPI,Processing,Lucknow,False,False,False,False,False,False,False,False,3198.0,0.0,False,False
+ORD100346,CUST1083,Hair Serum,Beauty,3.0,599.0,1797.0,2024-04-28,Credit Card,Delivered,Chennai,False,False,False,False,False,False,False,False,1797.0,0.0,False,False
+ORD100022,CUST1117,Sunscreen,Beauty,2.0,399.0,798.0,2024-10-19,Debit Card,Shipped,Jaipur,False,False,False,False,False,False,False,False,798.0,0.0,False,False
+ORD100314,CUST1150,Cycling Helmet,Sports,1.0,1299.0,1299.0,2024-10-28,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100022,CUST1117,Power Bank,Electronics,1.0,1299.0,1299.0,2024-10-19,Debit Card,Shipped,Jaipur,False,False,False,False,False,False,False,False,1299.0,0.0,False,False
+ORD100312,CUST1057,Wrist Watch,Fashion,2.0,2199.0,4398.0,2025-01-07,Cash on Delivery,Delivered,Ahmedabad,False,False,False,False,False,False,False,False,4398.0,0.0,False,False
+ORD100295,CUST1021,Dumbbell Set,Sports,1.0,1599.0,1599.0,2025-08-02,Credit Card,Cancelled,Pune,False,False,False,False,False,False,False,False,1599.0,0.0,False,False
+ORD100394,CUST1052,Storage Organizer,Home & Kitchen,3.0,649.0,1947.0,2025-06-14,Debit Card,Delivered,Pune,False,False,False,False,False,False,False,False,1947.0,0.0,False,False
+ORD100236,CUST1023,Running Shoes,Fashion,2.0,2499.0,4998.0,2025-03-25,Cash on Delivery,Delivered,Mumbai,False,False,False,False,False,False,False,False,4998.0,0.0,False,False
+ORD100055,CUST1126,Storage Organizer,Home & Kitchen,4.0,649.0,2596.0,2024-04-18,Net Banking,Unknown,Jaipur,False,False,False,False,False,False,False,False,2596.0,0.0,False,False
+ORD100277,CUST1045,Yoga Mat,Sports,3.0,799.0,2397.0,2024-06-29,Debit Card,Processing,Hyderabad,False,False,False,False,False,False,False,False,2397.0,0.0,False,False
+ORD100183,,Face Wash,Beauty,2.0,249.0,498.0,2024-07-26,Credit Card,Delivered,Lucknow,False,True,False,False,False,False,False,False,498.0,0.0,False,False
